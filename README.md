@@ -73,8 +73,6 @@ Se desarrollaron ocho consultas sobre la tabla `creditrisk_db.credit_risk_curate
 
 Para explorar el dashboard interactivo en tiempo real haga clic en la imagen de abajo :
 
-[![Ver Dashboard en Power BI](Para explorar el dashboard interactivo en tiempo real haga clic en la imagen de abajo :
-
 [![Ver Dashboard en Power BI](doc/dashboard/01_resumen_ejecutivo.png)](https://app.powerbi.com/groups/me/reports/4cb1ef3d-ed08-467d-b974-2e9dfebfd129/b7cb0beaff9af7a8cfc1?experience=power-bi)
 
 ---
