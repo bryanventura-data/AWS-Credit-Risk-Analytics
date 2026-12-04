@@ -71,12 +71,19 @@ Se desarrollaron ocho consultas sobre la tabla `creditrisk_db.credit_risk_curate
 
 ## Dashboard en Power BI
 
-Para explorar el dashboard interactivo en tiempo real haga clic en la imagen de abajo :
+### 1. Resumen ejecutivo
 
-[![Ver Dashboard en Power BI](doc/dashboard/01_resumen_ejecutivo.png)](https://app.powerbi.com/groups/me/reports/4cb1ef3d-ed08-467d-b974-2e9dfebfd129/b7cb0beaff9af7a8cfc1?experience=power-bi)
+![Resumen ejecutivo](docs/dashboard/01_resumen_ejecutivo.png)
+
+### 2. Análisis de riesgo crediticio
+
+![Análisis de riesgo crediticio](docs/dashboard/02_analisis_riesgo.png)
+
+### 3. Perfil del prestatario
+
+![Perfil del prestatario](docs/dashboard/03_perfil_prestatario.png)
 
 [Descargar archivo Power BI (.pbix)](powerbi/Credit_Risk_Dashboard.pbix).
----
 
 ## Reproducibilidad
 
